@@ -52,7 +52,8 @@ for i in IND:
             projects.append(BY_HOST[d])
         else:
             print('  note: %s not found in projects.json, skipped' % d)
-    posts = [p for p in POSTS if p['category'] == i['blogCategory']]
+    # newest first (posts.json is appended in date order), so the Guides section shows the latest 6
+    posts = [p for p in POSTS if p['category'] == i['blogCategory']][::-1]
     ld = [
         {'@context': 'https://schema.org', '@type': 'Service', 'name': i['h1'], 'description': i['metaDescription'],
          'serviceType': 'Website design and SEO', 'url': url,
