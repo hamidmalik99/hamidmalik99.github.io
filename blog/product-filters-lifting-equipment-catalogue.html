@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), loaded only after cookie consent (see /assets/consent.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+  window.hbLoadGA = function () {
+    if (window.hbGALoaded) return;
+    window.hbGALoaded = true;
+    gtag('consent', 'update', {analytics_storage: 'granted'});
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Q0XB01T27X';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-Q0XB01T27X');
+  };
+  try { if (localStorage.getItem('hb_consent') === 'granted') window.hbLoadGA(); } catch (e) {}
+</script>
+<script src="/assets/consent.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Filters for Lifting Equipment Catalogues</title>
+<meta name="description" content="How to set up product filters for lifting equipment catalogues in WooCommerce: attributes, the filters buyers use, speed, and Google&#x27;s faceted URL advice.">
+<link rel="canonical" href="https://hamidbuilds.dev/blog/product-filters-lifting-equipment-catalogue.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Hamid Ali Asad">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="hamidbuilds.dev">
+<meta property="og:title" content="Product Filters for Lifting Equipment Catalogues">
+<meta property="og:description" content="How to set up product filters for lifting equipment catalogues in WooCommerce: attributes, the filters buyers use, speed, and Google&#x27;s faceted URL advice.">
+<meta property="og:url" content="https://hamidbuilds.dev/blog/product-filters-lifting-equipment-catalogue.html">
+<meta property="og:image" content="https://hamidbuilds.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Product Filters for Lifting Equipment Catalogues">
+<meta name="twitter:description" content="How to set up product filters for lifting equipment catalogues in WooCommerce: attributes, the filters buyers use, speed, and Google&#x27;s faceted URL advice.">
+<meta name="twitter:image" content="https://hamidbuilds.dev/assets/og-image.png">
+<meta name="theme-color" content="#0B1628">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23E2B04A'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-weight='800' font-size='30' fill='%230B1628'%3Ehb%3C/text%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="hamidbuilds.dev blog" href="https://hamidbuilds.dev/blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Product Filters for Lifting Equipment Catalogues: A Guide", "description": "How to set up product filters for lifting equipment catalogues in WooCommerce: attributes, the filters buyers use, speed, and Google's faceted URL advice.", "datePublished": "2026-11-01", "dateModified": "2026-11-01", "mainEntityOfPage": "https://hamidbuilds.dev/blog/product-filters-lifting-equipment-catalogue.html", "image": "https://hamidbuilds.dev/assets/og-image.png", "keywords": "Lifting Equipment, WooCommerce, Product Filters, Faceted Navigation, Technical SEO", "articleSection": "Industrial & B2B Websites", "author": {"@type": "Person", "name": "Hamid Ali Asad", "url": "https://hamidbuilds.dev/#about"}, "publisher": {"@type": "Organization", "name": "hamidbuilds.dev", "url": "https://hamidbuilds.dev"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hamidbuilds.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hamidbuilds.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Product Filters for Lifting Equipment Catalogues: A Guide", "item": "https://hamidbuilds.dev/blog/product-filters-lifting-equipment-catalogue.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which filters should a lifting equipment website have?", "acceptedAnswer": {"@type": "Answer", "text": "Use filters that match how buyers think about each product type: working load limit, number of legs, grade, reach and fittings for chain slings; working load limit and length for webbing slings; type and pin type for shackles; and capacity and type for hoists. Show only filters relevant to each category, plus stock and brand where useful."}}, {"@type": "Question", "name": "Should product filters use attributes or categories in WooCommerce?", "acceptedAnswer": {"@type": "Answer", "text": "Use categories for product types, such as chain slings or shackles, and attributes for specifications buyers filter by, such as working load limit or length. WooCommerce explains that attributes can be used for filtering and recommends defining them globally so they can be shared and updated across the store."}}, {"@type": "Question", "name": "Do filtered product URLs hurt SEO?", "acceptedAnswer": {"@type": "Answer", "text": "They can. Google explains that faceted navigation based on URL parameters can create a huge number of URLs, leading to overcrawling and slower discovery of new pages. It recommends preventing crawling of filtered URLs you don't need indexed, or following its best practices if you do, such as returning a 404 for empty combinations."}}, {"@type": "Question", "name": "How do I make filters fast on a large WooCommerce catalogue?", "acceptedAnswer": {"@type": "Answer", "text": "Keep attributes global and consistent so filters handle fewer values, choose a filter tool and test it on a copy of your full catalogue, and use good hosting with caching. Performance varies a lot between tools and catalogues, so test with your real products rather than relying on demo stores."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="hamidbuilds.dev home">
+      <span class="brand-mark" aria-hidden="true">hb</span>
+      <span class="brand-name">hamidbuilds<span>.dev</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#agencies">For agencies</a><a href="/industries/">Industries</a><a href="/work.html">Work</a><a href="/blog/" aria-current="page">Blog</a><a href="/#about">About</a>
+      <a class="btn btn-gold" href="/#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="page-hero post-hero">
+      <div class="wrap post-wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span>Industrial &amp; B2B Websites</span></nav>
+        <p class="post-cat post-cat-dark">Industrial &amp; B2B Websites</p>
+        <h1>Product Filters for Lifting Equipment Catalogues: A Guide</h1>
+        <div class="byline">
+          <img src="/assets/hamid-480.webp" alt="" width="44" height="44">
+          <span><strong>Hamid Ali Asad</strong><small><time datetime="2026-11-01">November 2026</time> · 7 min read</small></span>
+        </div>
+      </div>
+    </header>
+    <div class="wrap post-wrap post-body">
+      <aside class="answer-box" aria-label="Short answer">
+        <p class="eyebrow">The short answer</p>
+        <p>Product filters for lifting equipment catalogues work best when categories cover product types and global attributes hold specifications such as working load limit, length, grade and fittings, sorted numerically. Show only relevant filters per category, test speed on the full catalogue, and keep filtered URLs out of Google&#x27;s crawl unless you need them indexed.</p>
+      </aside>
+      <section class="takeaways" aria-label="Key takeaways">
+        <h2>Key takeaways</h2>
+        <ul class="ticks"><li>Clean, consistent product data matters more than the filter plugin you choose.</li><li>WooCommerce recommends defining attributes globally so they can be used across products.</li><li>Use the &#x27;Name (numeric)&#x27; sort order for working load limits, lengths and sizes.</li><li>Show only the filters relevant to each category, with product counts.</li><li>Google warns that parameter-based faceted navigation can cause overcrawling and recommends controlling it.</li></ul>
+      </section>
+      <div class="prose">
+<p>A lifting equipment catalogue can run to thousands of products: shackles in every size, chain slings by grade and leg count, hoists by capacity, webbing slings by length. When a buyer lands on a category page with hundreds of near-identical items, they need to narrow it down fast. Product filters for lifting equipment catalogues let them do that by working load limit, length, grade or fitting type, the way they actually think about the products. Done badly, filters can also create thousands of near-duplicate URLs that waste Google's crawling time. This guide covers how to structure categories and attributes in WooCommerce, which filters buyers need, how to keep filters fast, and what Google says about crawling filtered pages. It's written for UK suppliers.</p>
+<h2>Start with structure, not filters</h2>
+<p>Filters only work if the product data behind them is clean and consistent. WooCommerce's guide to <a href="https://woocommerce.com/document/managing-product-taxonomies/">managing product categories, tags and attributes</a> explains the three ways to organise products:</p>
+<ul>
+<li><strong>Categories</strong> are hierarchical, with parent and child categories, and are the primary way to group similar products. For example: Lifting slings &gt; Chain slings &gt; 2-leg chain slings.</li>
+<li><strong>Tags</strong> have no hierarchy and suit shared characteristics that cut across categories.</li>
+<li><strong>Attributes</strong> consist of a name and terms, and can be used to filter products as well as to create variable products.</li>
+</ul>
+<p>For a lifting equipment catalogue, the specifications buyers filter by, such as working load limit, length and grade, belong in attributes. Use categories for product types, and use tags sparingly.</p>
+<h3>Use global attributes</h3>
+<p>WooCommerce's documentation says attributes can be defined globally, so they're available to any product and easy to update across the store, or individually on a single product. It says that generally it's preferable to define attributes globally.</p>
+<p>For filters, global attributes are essential: a filter can only group products that share the same attribute and the same terms. "WLL 2t", "2 tonne" and "2000kg" entered on different products are three different values to a filter.</p>
+<h3>Sort numbers properly</h3>
+<p>The same documentation explains that each global attribute has a default sort order, including "Name (numeric)" for attributes whose terms are numbers. Use it for working load limits, lengths and diameters, so "10t" doesn't appear before "2t".</p>
+<h2>Product filters for lifting equipment catalogues: what buyers use</h2>
+<p>Ask your sales team what customers ask for on the phone. Typical filters for a lifting equipment catalogue:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Product type</th>
+<th>Useful filters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chain slings</td>
+<td>Working load limit, number of legs, chain grade, reach, top and bottom fittings</td>
+</tr>
+<tr>
+<td>Webbing and roundslings</td>
+<td>Working load limit, effective length, type</td>
+</tr>
+<tr>
+<td>Shackles</td>
+<td>Working load limit, type, pin type, finish</td>
+</tr>
+<tr>
+<td>Hoists</td>
+<td>Capacity, type (manual chain, lever, electric), height of lift</td>
+</tr>
+<tr>
+<td>Lifting beams</td>
+<td>Capacity, span</td>
+</tr>
+</tbody>
+</table></div>
+<p>Show only the filters that make sense for each category. A buyer browsing shackles doesn't need a "number of legs" filter.</p>
+<p>Also include:</p>
+<ul>
+<li><strong>Stock availability</strong>, if your stock data is reliable</li>
+<li><strong>Brand</strong>, if buyers specify particular manufacturers</li>
+<li><strong>Price</strong>, for consumables</li>
+</ul>
+<h2>Making filters easy to use</h2>
+<ul>
+<li><strong>Show the number of matching products</strong> next to each filter option, and hide options that would return nothing.</li>
+<li><strong>Let buyers combine filters</strong> and remove them easily, with a visible "clear all".</li>
+<li><strong>Make filters work well on a phone.</strong> Many trade buyers browse from site, so use a filter panel that opens and closes cleanly.</li>
+<li><strong>Pair filters with good product titles.</strong> A title like "Grade 80 2-leg chain sling, 3.15t, 2m" helps buyers confirm they've found the right item.</li>
+<li><strong>Add a search box that understands product codes</strong>, since regular customers often know the part number.</li>
+</ul>
+<p>WooCommerce documents its own product filter blocks, and many specialist filter plugins exist. Test any option on a copy of your full catalogue before choosing.</p>
+<h2>Keeping filters fast</h2>
+<p>Filtering a large catalogue can be demanding on your database. A few practical steps:</p>
+<ul>
+<li>keep attributes global and consistent, so filters don't have to handle thousands of one-off values</li>
+<li>test filter speed on your real catalogue, not a demo store</li>
+<li>use caching and good hosting; my guide to <a href="/blog/scaling-woocommerce-hpos-caching-checkout-optimization.html">scaling WooCommerce</a> covers order storage and caching</li>
+</ul>
+<h2>What Google says about filtered URLs</h2>
+<p>Google's guidance on <a href="https://developers.google.com/crawling/docs/faceted-navigation">managing crawling of faceted navigation URLs</a> explains that faceted navigation based on URL parameters can generate an effectively infinite number of URLs. That can lead to overcrawling, where Google spends time on large numbers of filtered URLs, and slower discovery of new, useful URLs.</p>
+<p>It recommends one of two approaches:</p>
+<ol>
+<li><strong>If you don't need filtered URLs in Google</strong>, prevent crawling of them, for example with robots.txt rules, while allowing crawling of individual product pages and a listing page without filters. It also says that using URL fragments for filters means they have no impact on crawling.</li>
+<li><strong>If you do need some filtered URLs indexed</strong>, follow its best practices: use the standard <code>&amp;</code> parameter separator, keep the order of filters in a URL path consistent with no duplicates, and return a <code>404</code> status code for filter combinations that return no results.</li>
+</ol>
+<p>It adds that <code>rel="canonical"</code> and <code>rel="nofollow"</code> can signal preferences, but are generally less effective in the long term than those approaches.</p>
+<h3>A practical approach</h3>
+<p>For most suppliers:</p>
+<ul>
+<li><strong>Let Google index category pages and product pages</strong>, such as "Chain slings" and each individual sling</li>
+<li><strong>Create real category pages for important combinations</strong> people search for, such as "2-leg chain slings", with their own descriptions, rather than relying on filter URLs</li>
+<li><strong>Keep other filter combinations out of the crawl</strong>, using your filter tool's settings or robots.txt rules</li>
+<li><strong>Check Search Console</strong> after launch for large numbers of filtered URLs being crawled</li>
+</ul>
+<p>Test any robots.txt change carefully. Blocking the wrong pattern can hide important pages.</p>
+<h2>Before and after: a category page</h2>
+<p>Here's an invented example.</p>
+<p><strong>Before:</strong> A "Lifting slings" category showing 640 products in one long list, with only a price filter. Buyers phone the office to ask whether a particular length is in stock.</p>
+<p><strong>After:</strong> "Lifting slings" splits into chain, wire rope, webbing and roundsling categories. Each has filters for working load limit, length and fittings, sorted numerically, with counts shown and empty options hidden. Filtered URLs are kept out of Google's crawl, while each category and product page is indexed.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Inconsistent attribute values.</strong> "2t", "2 tonne" and "2000kg" break filters.</li>
+<li><strong>One-off product attributes.</strong> Product-level attributes can't be shared across products, so they can't power filters.</li>
+<li><strong>Every filter on every category.</strong> Show only what's relevant.</li>
+<li><strong>Letting every filter combination be crawled.</strong> Google warns this can lead to overcrawling.</li>
+<li><strong>No product code search.</strong> Regular buyers often know exactly what they want.</li>
+</ul>
+<h2>Product filter checklist</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Categories for product types, attributes for specifications</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Global attributes with consistent terms</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Numeric sort order for WLL, length and size</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Relevant filters per category only</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Product counts shown, empty options hidden</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Filters work well on mobile</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Search handles product codes</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Filter speed tested on the full catalogue</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Filtered URLs handled as Google recommends</td>
+<td>Yes / No</td>
+</tr>
+<tr>
+<td>Search Console checked after launch</td>
+<td>Yes / No</td>
+</tr>
+</tbody>
+</table></div>
+<h2>How I can help</h2>
+<p>I build WooCommerce stores for lifting equipment and industrial suppliers in the UK, including clean category and attribute structures, fast product filters, product code search, trade accounts and quote forms, with crawling of filtered pages set up properly. For product pages, see my guide to <a href="/blog/selling-lifting-equipment-online.html">selling lifting equipment online</a>. You can see more about my <a href="/industries/industrial-suppliers/">websites for industrial suppliers</a> or browse <a href="/work.html">100+ sites in my portfolio</a>.</p>
+<p>If buyers can't find products in your catalogue, <a href="/#contact">get in touch</a>.</p>
+      </div>
+      <section class='faqs'><h2>Frequently asked questions</h2><details class="faq"><summary>Which filters should a lifting equipment website have?</summary><p>Use filters that match how buyers think about each product type: working load limit, number of legs, grade, reach and fittings for chain slings; working load limit and length for webbing slings; type and pin type for shackles; and capacity and type for hoists. Show only filters relevant to each category, plus stock and brand where useful.</p></details><details class="faq"><summary>Should product filters use attributes or categories in WooCommerce?</summary><p>Use categories for product types, such as chain slings or shackles, and attributes for specifications buyers filter by, such as working load limit or length. WooCommerce explains that attributes can be used for filtering and recommends defining them globally so they can be shared and updated across the store.</p></details><details class="faq"><summary>Do filtered product URLs hurt SEO?</summary><p>They can. Google explains that faceted navigation based on URL parameters can create a huge number of URLs, leading to overcrawling and slower discovery of new pages. It recommends preventing crawling of filtered URLs you don&#x27;t need indexed, or following its best practices if you do, such as returning a 404 for empty combinations.</p></details><details class="faq"><summary>How do I make filters fast on a large WooCommerce catalogue?</summary><p>Keep attributes global and consistent so filters handle fewer values, choose a filter tool and test it on a copy of your full catalogue, and use good hosting with caching. Performance varies a lot between tools and catalogues, so test with your real products rather than relying on demo stores.</p></details></section>
+      <aside class="industry-box"><p class="eyebrow">Websites for industrial suppliers</p><p>I build WooCommerce and WordPress sites for lifting equipment and industrial suppliers, with searchable catalogues, spec sheets and quote requests.</p><a class="btn btn-navy" href="/industries/industrial-suppliers/">See how I help industrial suppliers →</a></aside>
+      <div class="chips post-tags"><span class="chip">Lifting Equipment</span><span class="chip">WooCommerce</span><span class="chip">Product Filters</span><span class="chip">Faceted Navigation</span><span class="chip">Technical SEO</span></div>
+      <div class="author-box">
+        <img src="/assets/hamid-480.webp" alt="Hamid Ali Asad" width="72" height="72" loading="lazy">
+        <div><strong>Written by Hamid Ali Asad</strong><p>WordPress developer and SEO specialist with 5+ years of experience, building sites for agencies and small businesses across Australia, the UK and the US.</p><a href="/#about">More about Hamid →</a></div>
+      </div>
+    </div>
+  </article>
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head-row"><div class="section-head"><p class="eyebrow">Keep reading</p><h2>More from the blog</h2></div><a class="btn btn-navy" href="/blog/">All articles →</a></div>
+      <div class="post-grid"><a class="post-card" href="/blog/engineering-project-portfolio-website.html" data-cat="Engineering Websites"><div class="post-card-top"><span class="post-cat">Engineering Websites</span></div><div class="post-card-body"><span class="card-meta">November 2026 · 6 min read</span><h3>Engineering Project Portfolio: Present Projects That Win Work</h3><p class="card-desc">How to build an engineering project portfolio that wins work: page structure, filters, Google image best practice, client permission and testimonial rules.</p><span class="post-more">Read article →</span></div></a><a class="post-card" href="/blog/fractional-cfo-pricing-page.html" data-cat="Finance Firm Websites"><div class="post-card-top"><span class="post-cat">Finance Firm Websites</span></div><div class="post-card-body"><span class="card-meta">November 2026 · 6 min read</span><h3>Fractional CFO Pricing Page: How to Show Fees on Your Website</h3><p class="card-desc">How to build a fractional CFO pricing page: ways to show fees, what to include, and UK and US rules on &#x27;from&#x27; prices, VAT and qualifications.</p><span class="post-more">Read article →</span></div></a><a class="post-card" href="/blog/business-broker-email-marketing.html" data-cat="Business Broker Websites"><div class="post-card-top"><span class="post-cat">Business Broker Websites</span></div><div class="post-card-body"><span class="card-meta">November 2026 · 6 min read</span><h3>Business Broker Email Marketing: Stay in Touch With Future Sellers</h3><p class="card-desc">Business broker email marketing that nurtures future sellers: building a list from your website, what to send, and the CAN-SPAM rules emails must follow.</p><span class="post-more">Read article →</span></div></a></div>
+    </div>
+  </section>
+
+<section class="contact" style="background:transparent;padding:0 0 96px">
+  <div class="wrap">
+    <div class="contact-card" style="align-items:center">
+      <div class="contact-copy">
+        <h2>Make Your Catalogue Easy to Search</h2>
+        <p>Agencies: send me a test project. Business owners: tell me what you need and get a fixed quote within 24 hours.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-gold btn-lg" href="/#contact">Get a fixed quote →</a>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/923077138743" target="_blank" rel="noopener">WhatsApp me</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Hamid Ali Asad · hamidbuilds.dev · Lahore, Pakistan</span>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/industries/">Industries</a><a href="/work.html">Work</a><a href="/blog/">Blog</a><a href="mailto:info@hamidbuilds.dev">info@hamidbuilds.dev</a><a href="#" data-cookie-settings>Cookie settings</a></nav>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/923077138743" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
