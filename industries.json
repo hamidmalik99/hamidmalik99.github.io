@@ -115,7 +115,13 @@
     "answer": "Yes. I handle technical and on-page SEO and can set up location pages and an articles section. I'll explain which searches are realistic to target for your area."
    }
   ],
-  "singular": "fractional CFO"
+  "singular": "fractional CFO",
+  "caseStudy": {
+   "url": "/case-studies/longfield/",
+   "label": "Case study · Financial services",
+   "title": "Two websites for a UK finance and acquisitions group",
+   "text": "How I built Longfield Financial Advisory and Longfield Business Group, and why the client came back for a second site."
+  }
  },
  {
   "slug": "business-brokers",

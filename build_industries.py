@@ -80,6 +80,15 @@ for i in IND:
       <div class="cards">{"".join(project_card(p) for p in projects)}</div>
     </div>
   </section>'''
+    case = ''
+    cs = i.get('caseStudy')
+    if cs:
+        case = f'''
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <a class="cs-link" href="{e(cs["url"])}"><span class="eyebrow">{e(cs["label"])}</span><strong>{e(cs["title"])}</strong><span>{e(cs["text"])}</span><span class="post-more">Read the case study →</span></a>
+    </div>
+  </section>'''
     guides = ''
     if posts:
         guides = f'''
@@ -134,6 +143,7 @@ for i in IND:
     </div>
   </section>
 {work}
+{case}
 {guides}
   <section class="section">
     <div class="wrap post-wrap" style="padding:0">
