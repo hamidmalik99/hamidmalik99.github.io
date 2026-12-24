@@ -383,3 +383,11 @@ p{margin:0}
 .cs-link strong{font-family:var(--display);font-size:clamp(22px,3vw,30px);line-height:1.2}
 .cs-link span:not(.eyebrow):not(.post-more){color:var(--body-dark);font-size:17px}
 .cs-link .post-more{color:var(--gold-soft)}
+.cs-quote{margin-top:24px;background:var(--navy-800);border:0;color:#fff;padding:44px;position:relative}
+.cs-quote::before{content:"“";position:absolute;top:8px;left:32px;font-family:var(--display);font-size:110px;line-height:1;color:var(--gold);opacity:.35}
+.cs-quote blockquote{font-family:var(--display);font-size:clamp(22px,2.8vw,30px);line-height:1.35;font-weight:600;color:#fff;margin:0;position:relative}
+.cs-quote figcaption{margin-top:24px}
+.cs-quote .avatar{background:#24375A;color:var(--gold-soft)}
+.cs-quote figcaption strong{color:#fff}
+.cs-quote figcaption small{color:var(--muted-dark)}
+@media (max-width:640px){.cs-quote{padding:32px 24px}}
