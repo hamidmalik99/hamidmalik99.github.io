@@ -84,7 +84,7 @@ for i in IND:
     cs = i.get('caseStudy')
     if cs:
         case = f'''
-  <section class="section" style="padding-top:0">
+  <section class="section" style="padding:48px 0 0">
     <div class="wrap">
       <a class="cs-link" href="{e(cs["url"])}"><span class="eyebrow">{e(cs["label"])}</span><strong>{e(cs["title"])}</strong><span>{e(cs["text"])}</span><span class="post-more">Read the case study →</span></a>
     </div>
@@ -116,6 +116,7 @@ for i in IND:
     </div>
   </section>
 
+{case}
   <section class="section">
     <div class="wrap">
       <div class="section-head"><p class="eyebrow">The problem</p><h2>Where most {e(i["singular"])} websites fall short</h2></div>
@@ -143,7 +144,6 @@ for i in IND:
     </div>
   </section>
 {work}
-{case}
 {guides}
   <section class="section">
     <div class="wrap post-wrap" style="padding:0">
