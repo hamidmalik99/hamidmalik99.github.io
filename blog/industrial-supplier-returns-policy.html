@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js), loaded only after cookie consent (see /assets/consent.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+  window.hbLoadGA = function () {
+    if (window.hbGALoaded) return;
+    window.hbGALoaded = true;
+    gtag('consent', 'update', {analytics_storage: 'granted'});
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Q0XB01T27X';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-Q0XB01T27X');
+  };
+  try { if (localStorage.getItem('hb_consent') === 'granted') window.hbLoadGA(); } catch (e) {}
+</script>
+<script src="/assets/consent.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industrial Supplier Returns Policy Guide</title>
+<meta name="description" content="How to write an industrial supplier returns policy for trade and retail buyers: consumer rights, the 14-day right to cancel and WooCommerce setup tips.">
+<link rel="canonical" href="https://hamidbuilds.dev/blog/industrial-supplier-returns-policy.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Hamid Ali Asad">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="hamidbuilds.dev">
+<meta property="og:title" content="Industrial Supplier Returns Policy Guide">
+<meta property="og:description" content="How to write an industrial supplier returns policy for trade and retail buyers: consumer rights, the 14-day right to cancel and WooCommerce setup tips.">
+<meta property="og:url" content="https://hamidbuilds.dev/blog/industrial-supplier-returns-policy.html">
+<meta property="og:image" content="https://hamidbuilds.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Industrial Supplier Returns Policy Guide">
+<meta name="twitter:description" content="How to write an industrial supplier returns policy for trade and retail buyers: consumer rights, the 14-day right to cancel and WooCommerce setup tips.">
+<meta name="twitter:image" content="https://hamidbuilds.dev/assets/og-image.png">
+<meta name="theme-color" content="#0B1628">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23E2B04A'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-weight='800' font-size='30' fill='%230B1628'%3Ehb%3C/text%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="hamidbuilds.dev blog" href="https://hamidbuilds.dev/blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Industrial Supplier Returns Policy: Trade and Retail in WooCommerce", "description": "How to write an industrial supplier returns policy for trade and retail buyers: consumer rights, the 14-day right to cancel and WooCommerce setup tips.", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "mainEntityOfPage": "https://hamidbuilds.dev/blog/industrial-supplier-returns-policy.html", "image": "https://hamidbuilds.dev/assets/og-image.png", "keywords": "Industrial Suppliers, WooCommerce, Returns Policy, Consumer Rights, B2B Websites", "articleSection": "Industrial & B2B Websites", "author": {"@type": "Person", "name": "Hamid Ali Asad", "url": "https://hamidbuilds.dev/#about"}, "publisher": {"@type": "Organization", "name": "hamidbuilds.dev", "url": "https://hamidbuilds.dev"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hamidbuilds.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hamidbuilds.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Industrial Supplier Returns Policy: Trade and Retail in WooCommerce", "item": "https://hamidbuilds.dev/blog/industrial-supplier-returns-policy.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do consumer returns rules apply to trade customers?", "acceptedAnswer": {"@type": "Answer", "text": "Business Companion, the government-backed Trading Standards guidance site, says its returns policy guidance does not apply to businesses that sell only to other businesses. If you sell to both trade and consumers, consumer rights apply to your consumer sales, while trade returns should be covered by trade terms and conditions drafted or reviewed by a solicitor."}}, {"@type": "Question", "name": "How long do consumers have to cancel an online order?", "acceptedAnswer": {"@type": "Answer", "text": "GOV.UK says you must tell online customers they can cancel up to 14 days after their order is delivered, without giving a reason. They then have another 14 days to return the item, and you must refund within 14 days of receiving it back. If you do not tell them about the right to cancel, they can cancel within the next 12 months."}}, {"@type": "Question", "name": "Can I charge a restocking fee on returns?", "acceptedAnswer": {"@type": "Answer", "text": "For consumers buying at a distance, Business Companion lists \"Returns are subject to a restocking fee\" among statements likely to mislead them about their rights. GOV.UK also says you cannot deduct fees from a cancellation refund unless the item has been used or damaged. Trade customers are a separate matter for your trade terms and your solicitor."}}, {"@type": "Question", "name": "How do I show different returns terms in WooCommerce?", "acceptedAnswer": {"@type": "Answer", "text": "Use customer roles, for example the roles used for trade accounts, to link the right terms at checkout and in order confirmation emails. Keep the returns wording on one page, link it from product pages, cart, checkout and footer, flag made-to-order products with an attribute, and add a returns form that asks whether the buyer is a consumer or trade customer."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="hamidbuilds.dev home">
+      <span class="brand-mark" aria-hidden="true">hb</span>
+      <span class="brand-name">hamidbuilds<span>.dev</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#agencies">For agencies</a><a href="/industries/">Industries</a><a href="/work.html">Work</a><a href="/blog/" aria-current="page">Blog</a><a href="/#about">About</a>
+      <a class="btn btn-gold" href="/#contact">Get a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="page-hero post-hero">
+      <div class="wrap post-wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span><span>Industrial &amp; B2B Websites</span></nav>
+        <p class="post-cat post-cat-dark">Industrial &amp; B2B Websites</p>
+        <h1>Industrial Supplier Returns Policy: Trade and Retail in WooCommerce</h1>
+        <div class="byline">
+          <img src="/assets/hamid-480.webp" alt="" width="44" height="44">
+          <span><strong>Hamid Ali Asad</strong><small><time datetime="2027-01-01">January 2027</time> · 7 min read</small></span>
+        </div>
+      </div>
+    </header>
+    <div class="wrap post-wrap post-body">
+      <aside class="answer-box" aria-label="Short answer">
+        <p class="eyebrow">The short answer</p>
+        <p>An industrial supplier returns policy for a shop selling to trade and the public should separate consumer and trade terms. Consumers keep legal rights for faulty goods and a 14-day right to cancel online orders, which a policy cannot remove, while trade returns follow your trade terms. Avoid restocking fees and &quot;no refunds&quot; wording for consumers.</p>
+      </aside>
+      <section class="takeaways" aria-label="Key takeaways">
+        <h2>Key takeaways</h2>
+        <ul class="ticks"><li>Business Companion says returns policies can add to, but not take away from, consumer rights.</li><li>GOV.UK says online consumers can cancel within 14 days of delivery, extended to 12 months if not told.</li><li>Restocking fees and &quot;sold as seen&quot; wording are listed by Business Companion as likely to mislead consumers.</li><li>Keep trade returns in trade terms and conditions drafted with a solicitor.</li><li>Use WooCommerce customer roles to show the right terms at checkout and in order emails.</li></ul>
+      </section>
+      <div class="prose">
+<p>Many industrial suppliers sell to trade accounts and to members of the public from the same WooCommerce shop. That creates a problem for your returns page: the rules that protect consumers don't work the same way as the terms you agree with trade customers. An <strong>industrial supplier returns policy</strong> page needs to handle both clearly, without misleading anyone about their rights.</p>
+<p>This guide covers how to structure a returns page for a supplier selling to both audiences, what UK government and Trading Standards guidance says about consumer returns, and how to set it up in WooCommerce. It's website guidance, not legal advice. Have your terms reviewed by a solicitor, and check the current guidance linked below.</p>
+<h2>Why an industrial supplier returns policy needs two audiences</h2>
+<p>Trade customers and consumers often buy the same products, such as lifting slings, shackles, fixings or PPE, but the buyers can have different rights.</p>
+<p>Business Companion, the government-backed Trading Standards guidance site, makes the distinction clear. Its guide to <a href="https://www.businesscompanion.info/en/quick-guides/fair-trading/writing-a-returns-policy">writing a returns policy</a> says consumers have rights where goods are faulty or not as described, that returns policies can add to but not take away from these rights, and that the guidance does not apply to businesses that sell only to other businesses.</p>
+<p>So if you sell only to trade, that consumer guidance doesn't cover you, and your returns terms should be set out in trade terms and conditions drafted with a solicitor. If you also sell to consumers online, Business Companion says their additional rights must be reflected in your standard terms and documentation.</p>
+<h2>What the guidance says about consumer returns</h2>
+<h3>Faulty and misdescribed goods</h3>
+<p>GOV.UK's guide to <a href="https://www.gov.uk/accepting-returns-and-giving-refunds">accepting returns and giving refunds</a> says you must offer a full refund if an item is faulty, not as described or does not do what it's supposed to. It also says it's illegal to restrict or take away customers' rights or to mislead them about their rights, for example with a sign saying you don't accept returns.</p>
+<h3>Online orders and the right to cancel</h3>
+<p>For online, mail and phone orders, GOV.UK says customers have the right to cancel for a limited time even if an item isn't faulty. You must offer a refund if they tell you within 14 days of receiving the item that they want to cancel, and they then have another 14 days to return it. You must refund within 14 days of receiving the item back, and refund the cost of standard delivery if they paid for it.</p>
+<p>GOV.UK's <a href="https://www.gov.uk/online-and-distance-selling-for-businesses">online and distance selling guide</a> adds that you must tell customers they can cancel up to 14 days after delivery. If you don't, they can cancel at any time in the next 12 months.</p>
+<p>GOV.UK lists some items where you only have to offer a refund if they're faulty, including personalised or custom-made items. That may matter if you make up slings or assemblies to order, but check how it applies to your products.</p>
+<h3>What not to say</h3>
+<p>Business Companion lists statements that are likely to mislead consumers about their rights, including "No refunds given," "Goods can only be exchanged," "Sold as seen," and, for distance sales, "Returns are subject to a restocking fee (for example, 20%)." It also says adding "Your statutory rights remain unaffected" to a misleading statement doesn't fix it, because two contradictory statements together are still likely to mislead.</p>
+<p>It says it's good practice to state explicitly that your policy is offered in addition to the customer's legal rights, and that your policy for distance sales could include a summary of legal rights, the right to cancel, whether the customer pays return costs, and any extra rights you offer.</p>
+<h2>Structure of the returns page</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Who it's for</th>
+<th>Source to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short intro</td>
+<td>Everyone</td>
+<td>Your own terms</td>
+</tr>
+<tr>
+<td>Consumer customers: your legal rights</td>
+<td>Consumers</td>
+<td>GOV.UK returns and refunds guidance</td>
+</tr>
+<tr>
+<td>Consumer customers: cancelling an online order</td>
+<td>Consumers</td>
+<td>GOV.UK online and distance selling</td>
+</tr>
+<tr>
+<td>Made-to-order items</td>
+<td>Consumers</td>
+<td>GOV.UK list of exceptions</td>
+</tr>
+<tr>
+<td>Trade account customers</td>
+<td>Trade</td>
+<td>Your trade terms and conditions</td>
+</tr>
+<tr>
+<td>How to return an item</td>
+<td>Everyone</td>
+<td>Your process</td>
+</tr>
+<tr>
+<td>Contact</td>
+<td>Everyone</td>
+<td>Your returns team</td>
+</tr>
+</tbody>
+</table></div>
+<p>Keep the consumer and trade sections visually separate, with clear headings, so nobody reads the wrong terms.</p>
+<h2>Before and after: the returns page intro</h2>
+<blockquote>
+<p><strong>Before:</strong> "All returns subject to a 25% restocking fee. No returns on sale items. Your statutory rights are not affected."</p>
+</blockquote>
+<p>For consumer customers buying online, Business Companion lists a restocking fee statement as likely to mislead, and GOV.UK says customers have the same refund rights in a sale as at full price. The disclaimer doesn't fix it.</p>
+<blockquote>
+<p><strong>After:</strong> "<strong>Returns.</strong> How returns work depends on whether you're buying as a consumer or on a trade account.</p>
+<p><strong>Buying as a consumer?</strong> You have legal rights if goods are faulty or not as described. If you ordered online, you can also cancel within 14 days of delivery without giving a reason. [Read your rights and how to cancel.] Our policy is offered in addition to your legal rights.</p>
+<p><strong>Trade account customers:</strong> Returns are covered by our [trade terms and conditions]. Please contact your account manager before sending anything back."</p>
+</blockquote>
+<p>The second version separates the two audiences, describes consumer rights accurately, and sends trade customers to the terms they've agreed.</p>
+<h2>Setting it up in WooCommerce</h2>
+<p>If you already use <a href="/blog/woocommerce-trade-accounts-industrial-suppliers.html">trade accounts in WooCommerce</a>, you can use the same customer roles to show the right information:</p>
+<ul>
+<li><strong>Link the right terms at checkout.</strong> Show consumers your consumer terms and returns page; show trade customers your trade terms.</li>
+<li><strong>Confirm the order by email</strong>, including the returns and cancellation information. GOV.UK's online selling guide says you must confirm the contract as soon as possible, for example by email, and provide a copy customers can save.</li>
+<li><strong>Flag made-to-order products.</strong> Use a product attribute or tag for custom items so the product page and order email can explain how returns work for them.</li>
+<li><strong>Add a returns request form</strong> that asks whether the customer is a consumer or trade account holder, with the order number, reason and photos for faults.</li>
+<li><strong>Keep one source of truth.</strong> Put the returns wording in one page and link to it from product pages, the cart, checkout and the footer, rather than copying it into many places.</li>
+</ul>
+<p>If you sell heavy or bulky items, say clearly on product and returns pages who pays for return delivery. Business Companion says for distance sales you must bear the return costs if you don't tell the consumer before they order.</p>
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>One policy for everyone.</strong> Trade terms applied to consumers may mislead them about their rights.</li>
+<li><strong>Restocking fees for consumer cancellations.</strong> Business Companion lists these as likely to mislead in distance sales.</li>
+<li><strong>"No refunds on sale items."</strong> GOV.UK says customers have the same rights in a sale.</li>
+<li><strong>Relying on "statutory rights not affected."</strong> It doesn't fix a misleading statement.</li>
+<li><strong>Not mentioning the right to cancel.</strong> GOV.UK says the cancellation period extends to up to 12 months if you don't tell customers about it.</li>
+<li><strong>Burying the returns page.</strong> Link it from product pages, checkout and order emails.</li>
+<li><strong>Guessing how trade terms work.</strong> Have a solicitor draft or review your trade terms.</li>
+</ul>
+<h2>Checklist: industrial supplier returns policy</h2>
+<ul>
+<li>[ ] Separate sections for consumers and trade account customers</li>
+<li>[ ] Consumer legal rights summarised accurately, with GOV.UK linked</li>
+<li>[ ] 14-day right to cancel explained for online consumer orders</li>
+<li>[ ] Made-to-order exceptions explained, if they apply to your products</li>
+<li>[ ] Statement that your policy is in addition to consumers' legal rights</li>
+<li>[ ] No restocking fees, "no refunds" or "sold as seen" wording for consumers</li>
+<li>[ ] Who pays return delivery stated before ordering</li>
+<li>[ ] Trade returns pointing to your trade terms and conditions</li>
+<li>[ ] Returns info included in order confirmation emails</li>
+<li>[ ] Returns request form asks consumer or trade</li>
+<li>[ ] Terms reviewed by a solicitor</li>
+</ul>
+<p>For more on industrial supplier websites, see the <a href="/industries/industrial-suppliers/">industrial suppliers industry page</a> and our guide to <a href="/blog/selling-lifting-equipment-online.html">selling lifting equipment online</a>.</p>
+<h2>Want a clearer WooCommerce store for trade and retail customers?</h2>
+<p>I'm Hamid, a WordPress and WooCommerce developer and SEO specialist with 5+ years of experience building websites for agencies and small businesses, with clients in the UK, Australia, the US, New Zealand and France. I build WooCommerce stores for industrial suppliers with trade accounts, clear policies and checkout flows for both trade and retail customers. You can see more than 100 sites I've worked on in <a href="/work.html">my portfolio</a>.</p>
+<p>If you'd like help setting up returns, terms and trade accounts in WooCommerce, <a href="/#contact">get in touch</a>.</p>
+      </div>
+      <section class='faqs'><h2>Frequently asked questions</h2><details class="faq"><summary>Do consumer returns rules apply to trade customers?</summary><p>Business Companion, the government-backed Trading Standards guidance site, says its returns policy guidance does not apply to businesses that sell only to other businesses. If you sell to both trade and consumers, consumer rights apply to your consumer sales, while trade returns should be covered by trade terms and conditions drafted or reviewed by a solicitor.</p></details><details class="faq"><summary>How long do consumers have to cancel an online order?</summary><p>GOV.UK says you must tell online customers they can cancel up to 14 days after their order is delivered, without giving a reason. They then have another 14 days to return the item, and you must refund within 14 days of receiving it back. If you do not tell them about the right to cancel, they can cancel within the next 12 months.</p></details><details class="faq"><summary>Can I charge a restocking fee on returns?</summary><p>For consumers buying at a distance, Business Companion lists &quot;Returns are subject to a restocking fee&quot; among statements likely to mislead them about their rights. GOV.UK also says you cannot deduct fees from a cancellation refund unless the item has been used or damaged. Trade customers are a separate matter for your trade terms and your solicitor.</p></details><details class="faq"><summary>How do I show different returns terms in WooCommerce?</summary><p>Use customer roles, for example the roles used for trade accounts, to link the right terms at checkout and in order confirmation emails. Keep the returns wording on one page, link it from product pages, cart, checkout and footer, flag made-to-order products with an attribute, and add a returns form that asks whether the buyer is a consumer or trade customer.</p></details></section>
+      <aside class="industry-box"><p class="eyebrow">Websites for industrial suppliers</p><p>I build WooCommerce and WordPress sites for lifting equipment and industrial suppliers, with searchable catalogues, spec sheets and quote requests.</p><a class="btn btn-navy" href="/industries/industrial-suppliers/">See how I help industrial suppliers →</a></aside>
+      <div class="chips post-tags"><span class="chip">Industrial Suppliers</span><span class="chip">WooCommerce</span><span class="chip">Returns Policy</span><span class="chip">Consumer Rights</span><span class="chip">B2B Websites</span></div>
+      <div class="author-box">
+        <img src="/assets/hamid-480.webp" alt="Hamid Ali Asad" width="72" height="72" loading="lazy">
+        <div><strong>Written by Hamid Ali Asad</strong><p>WordPress developer and SEO specialist with 5+ years of experience, building sites for agencies and small businesses across Australia, the UK and the US.</p><a href="/#about">More about Hamid →</a></div>
+      </div>
+    </div>
+  </article>
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head-row"><div class="section-head"><p class="eyebrow">Keep reading</p><h2>More from the blog</h2></div><a class="btn btn-navy" href="/blog/">All articles →</a></div>
+      <div class="post-grid"><a class="post-card" href="/blog/fractional-cfo-lead-magnet.html" data-cat="Finance Firm Websites"><div class="post-card-top"><span class="post-cat">Finance Firm Websites</span></div><div class="post-card-body"><span class="card-meta">December 2026 · 6 min read</span><h3>Fractional CFO Lead Magnet: Offer a Useful Free Template</h3><p class="card-desc">How to build a fractional CFO lead magnet: what free template to offer, the download page, UK consent and CAN-SPAM rules, and follow-up emails that help.</p><span class="post-more">Read article →</span></div></a><a class="post-card" href="/blog/business-broker-why-sell-with-us-page.html" data-cat="Business Broker Websites"><div class="post-card-top"><span class="post-cat">Business Broker Websites</span></div><div class="post-card-body"><span class="card-meta">December 2026 · 6 min read</span><h3>Business Broker Why Sell With Us Page: Make an Honest Case</h3><p class="card-desc">How to write a business broker why sell with us page: what you do, fees, when selling privately suits, honest evidence, and US and UK advertising rules.</p><span class="post-more">Read article →</span></div></a><a class="post-card" href="/blog/home-care-family-resources-page.html" data-cat="Home Care Websites"><div class="post-card-top"><span class="post-cat">Home Care Websites</span></div><div class="post-card-body"><span class="card-meta">December 2026 · 6 min read</span><h3>Home Care Family Resources Page: Point Families to Real Help</h3><p class="card-desc">How to build a home care family resources page: needs and carer&#x27;s assessments, lasting power of attorney, helplines and keeping official links accurate.</p><span class="post-more">Read article →</span></div></a></div>
+    </div>
+  </section>
+
+<section class="contact" style="background:transparent;padding:0 0 96px">
+  <div class="wrap">
+    <div class="contact-card" style="align-items:center">
+      <div class="contact-copy">
+        <h2>Improve Your WooCommerce Store</h2>
+        <p>Agencies: send me a test project. Business owners: tell me what you need and get a fixed quote within 24 hours.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-gold btn-lg" href="/#contact">Get a fixed quote →</a>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/923077138743" target="_blank" rel="noopener">WhatsApp me</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Hamid Ali Asad · hamidbuilds.dev · Lahore, Pakistan</span>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/industries/">Industries</a><a href="/work.html">Work</a><a href="/blog/">Blog</a><a href="mailto:info@hamidbuilds.dev">info@hamidbuilds.dev</a><a href="#" data-cookie-settings>Cookie settings</a></nav>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/923077138743" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
